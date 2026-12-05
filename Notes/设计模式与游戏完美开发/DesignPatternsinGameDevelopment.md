@@ -158,3 +158,31 @@ SoldierAttr theSoldierAttr = CharacterAttr as SoldierAttr;
 
 
 # 第三章 角色的产生
+
+## 工厂方法模式 Factory Method
+
+### 说明
+
+- Product 产品类：定义产品的操作接口，这个产品将由工厂卖出
+- ConcreteProduct 产品实现：实现产品功能的类
+- Creator: Factory Method
+- ConcreteCreator
+
+### 优缺点 
+
+使用泛型方法generic method来减少switch-case
+
+## 建造者 Builder 
+
+“流程分析安排”和“功能分开实现”独立开
+
+### 说明
+
+- Director 
+    - 负责对象构建时的流程分析安排
+    - construct方法中，明确定义对象组装流程，即调用builder接口方法的顺序
+- Builder：不同操作方法将“功能分开来实现”
+- ConcreteBuilder
+- Product
+
+大多利用工厂类获取所需功能组件
