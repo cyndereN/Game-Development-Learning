@@ -247,3 +247,39 @@ SoldierAttr theSoldierAttr = CharacterAttr as SoldierAttr;
 
 - 组件名称重复
 - 组件更名不易
+
+## 命令模式 Command
+
+### 说明 
+
+将请求封装成为对象，让你可以将客户端的不同请求参数化，并配合队列、记录、复原等方法泪来执行请求的操作
+
+分为请求的封装和请求的操作
+
+- Command 
+- ConcreteCommand
+- Receiver
+- Client
+- Invoker
+
+范例简单，但是是分析时可以着重在对象/行为加以分析
+
+- 如果希望让“命令对象”能包含最多可能的执行方法数量，那么就加强在命令类群组的设计分析：比如点餐，将饮料和餐点点餐单合为一张
+- 如果希望命令可以任意撤销或者不执行，那么着重invoker的设计：比如点餐，思考要用AI还是计算机系统辅助管理
+
+### 优缺点
+
+如果每一个功能请求都用，那么可能类过多不易维护
+
+请求对象并不需要被管理 可以不用
+
+## 责任链模式 Chain of Responsibility
+
+### 说明
+
+- Handler
+
+- ConcreteHandler
+
+- Client
+
