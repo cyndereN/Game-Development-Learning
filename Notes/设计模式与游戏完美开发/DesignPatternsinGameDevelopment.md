@@ -283,3 +283,28 @@ SoldierAttr theSoldierAttr = CharacterAttr as SoldierAttr;
 
 - Client
 
+用在了关卡通关条件等 
+
+# 第六章 辅助系统 
+
+## 观察者模式 Observer
+
+"事件发生”和“功能执行”之间不要有太多依赖
+
+“在对象之间定义一个一对多的连接方法，当一个对象变换形态时，其他关联的对象都会自动收到通知。”
+
+使用回调函数替代类（注意生命周期）
+
+双向通知和单向通知
+
+和command: 命令的管理 和 观察者/订阅者管理
+
+## 备忘录模式 Memento
+
+不违反封装的原则 获取一个对象的内部状态并保留在外部让该对象可以在日后恢复到原先保留时的状态
+
+### 说明
+
+- Originator
+- Memento
+- Caretaker
