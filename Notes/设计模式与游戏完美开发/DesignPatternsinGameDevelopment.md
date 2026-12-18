@@ -308,3 +308,15 @@ SoldierAttr theSoldierAttr = CharacterAttr as SoldierAttr;
 - Originator
 - Memento
 - Caretaker
+
+## 访问者 Visitor
+
+针对“管理双方的角色对象”应该提出一套更好的解决方案，将这种对每一个角色进行遍历或判断“的功能一致化
+
+### 说明
+
+定义一个能够在一个对象结构中对于所有元素执行的操作。访问者可以让你定义一个新的操作，而不必更改到被操作元素的类和接口 e.g., Accumulater<T>类的functor
+
+### 优缺点
+
+缺点之一是当增加了新的角色 访问者必须增加一个对应调用的方法。被访问类的封装性变差
